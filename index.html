@@ -1,0 +1,518 @@
+<!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
+<title>Portofolio Zulkifly</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@600;700;800&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<style>
+/* Layout: hero putih bergaris blueprint dengan kolase foto lapangan; busbar biru menghubungkan pengalaman kerja. Satu tampilan terang, putih dan biru. */
+:root{
+  --bg:#FFFFFF; --card:#FFFFFF; --surface:#F4F8FE; --sky:#E3EEFD; --ink:#0B1B33; --muted:#4B5F78; --line:#D3E0F1;
+  --accent:#0B5CE6; --accent-ink:#FFFFFF; --bus:#0A3D91; --deep:#061A44;
+  --circuit:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='420' height='300' viewBox='0 0 420 300' fill='none' stroke='%230B5CE6' stroke-opacity='0.28' stroke-width='1.6'%3E%3Cpath d='M420 40H300V90H230L200 120H120'/%3E%3Cpath d='M420 110H350V170H260'/%3E%3Cpath d='M420 200H330L300 230H190V290'/%3E%3Cpath d='M420 260H380V300'/%3E%3Cpath d='M300 90V0'/%3E%3Cpath d='M230 90V50H160'/%3E%3Ccircle cx='120' cy='120' r='5'/%3E%3Ccircle cx='260' cy='170' r='5'/%3E%3Ccircle cx='160' cy='50' r='5'/%3E%3Ccircle cx='190' cy='290' r='5'/%3E%3Ccircle cx='300' cy='90' r='3.5'/%3E%3Ccircle cx='330' cy='200' r='3.5'/%3E%3C/svg%3E");
+  --circuit-light:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='420' height='300' viewBox='0 0 420 300' fill='none' stroke='%239CC3FF' stroke-opacity='0.45' stroke-width='1.6'%3E%3Cpath d='M420 40H300V90H230L200 120H120'/%3E%3Cpath d='M420 110H350V170H260'/%3E%3Cpath d='M420 200H330L300 230H190V290'/%3E%3Cpath d='M420 260H380V300'/%3E%3Cpath d='M300 90V0'/%3E%3Cpath d='M230 90V50H160'/%3E%3Ccircle cx='120' cy='120' r='5'/%3E%3Ccircle cx='260' cy='170' r='5'/%3E%3Ccircle cx='160' cy='50' r='5'/%3E%3Ccircle cx='190' cy='290' r='5'/%3E%3Ccircle cx='300' cy='90' r='3.5'/%3E%3Ccircle cx='330' cy='200' r='3.5'/%3E%3C/svg%3E");
+  --f-display:'Archivo','Arial Narrow',Arial,sans-serif;
+  --f-body:'IBM Plex Sans',system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;
+  --f-mono:'IBM Plex Mono',ui-monospace,Menlo,Consolas,monospace;
+  color-scheme:light;
+}
+
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--ink);font-family:var(--f-body);font-size:16px;line-height:1.6;margin:0}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit}
+.wrap{max-width:1080px;margin:0 auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+h1,h2,h3{font-family:var(--f-display);line-height:1.1;margin:0;text-wrap:balance}
+.mono{font-family:var(--f-mono)}
+.label{font-family:var(--f-mono);font-size:.74rem;letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+
+/* top bar */
+.top{display:flex;flex-wrap:wrap;gap:.5rem 1.25rem;justify-content:space-between;align-items:center;padding-block:1rem}
+.top b{font-family:var(--f-display);font-weight:800;letter-spacing:.02em;color:var(--accent)}
+.top nav{display:flex;flex-wrap:wrap;gap:.25rem 1rem;font-size:.9rem}
+.top nav a{text-decoration:none;color:var(--muted);padding:.2rem 0;border-bottom:2px solid transparent}
+.top nav a:hover{color:var(--ink);border-color:var(--accent)}
+
+/* hero */
+.hero-band{position:relative;overflow:hidden;color:#fff;background:radial-gradient(900px 500px at 78% 40%,rgba(61,140,255,.55),transparent 60%),linear-gradient(135deg,#061A44 0%,#0A3D91 55%,#0B5CE6 100%)}
+.hero-band>svg.grid{position:absolute;inset:0;width:100%;height:100%}
+.hero-band .wave{position:absolute;left:0;bottom:0;width:100%;height:50px;opacity:.5}
+.hero{position:relative;z-index:1;display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);gap:clamp(1.5rem,5vw,3.5rem);align-items:center;padding-block:clamp(1.5rem,5vw,3.5rem) clamp(4.5rem,9vw,6.5rem)}
+.idrow{display:flex;align-items:center;gap:1rem}
+.avatar{width:84px;height:84px;border-radius:50%;object-fit:cover;object-position:50% 22%;border:3px solid #fff;box-shadow:0 0 0 4px rgba(120,180,255,.55),0 0 28px rgba(90,160,255,.7);background:#fff}
+.hero .label{color:#B9D4FF}
+.hero .sub{font-family:var(--f-mono);font-size:.8rem;color:#fff}
+.hero h1{font-size:clamp(3.2rem,10vw,6.4rem);font-weight:800;letter-spacing:-.03em;margin-top:1.1rem;color:#fff;text-shadow:0 0 40px rgba(110,170,255,.55)}
+.hero .role{font-family:var(--f-display);font-size:clamp(1.15rem,2.6vw,1.55rem);font-weight:600;margin-top:.9rem;color:#9CC3FF}
+.hero p.lead{max-width:54ch;color:#D6E5FF;margin:1.1rem 0 0}
+.facts{display:flex;flex-wrap:wrap;gap:.5rem;margin:1.4rem 0 0;padding:0;list-style:none}
+.facts li{font-family:var(--f-mono);font-size:.78rem;border:1px solid rgba(255,255,255,.35);background:rgba(255,255,255,.08);padding:.3rem .65rem;color:#fff}
+.cta{display:flex;flex-wrap:wrap;gap:.6rem;margin-top:1.6rem}
+.btn{display:inline-block;font-weight:600;text-decoration:none;padding:.75rem 1.2rem;border:2px solid #fff;color:#fff;transition:transform .15s}
+.btn.primary{background:#fff;color:var(--bus)}
+.btn:hover{transform:translateY(-2px)}
+.mosaic{position:relative;display:grid;grid-template-columns:1.1fr 1fr;grid-template-rows:1fr;gap:.6rem;aspect-ratio:1/1.08;min-width:0}
+.mosaic figure{margin:0;overflow:hidden;min-height:0;background:var(--sky);border:3px solid #fff;box-shadow:0 18px 40px -16px rgba(0,10,40,.8)}
+.mosaic img{width:100%;height:100%;object-fit:cover}
+.mosaic .m1 img{object-position:50% 70%}
+.mosaic .tagline{position:absolute;left:-.6rem;bottom:1rem;background:#fff;color:var(--bus);font-family:var(--f-mono);font-size:.72rem;font-weight:500;letter-spacing:.06em;padding:.4rem .75rem;text-transform:uppercase;box-shadow:0 8px 20px -8px rgba(0,10,40,.6)}
+.rightcol{min-width:0}
+.bigpic{margin:0;max-width:520px;margin-left:auto}
+.bigpic button{display:block;width:100%;padding:0;border:4px solid #fff;background:var(--sky);cursor:zoom-in;box-shadow:0 22px 44px -16px rgba(0,10,40,.85)}
+.bigpic img{width:100%;aspect-ratio:1/.85;object-fit:cover;object-position:50% 72%}
+.bigpic figcaption{font-family:var(--f-mono);font-size:.74rem;color:#CFE0FF;margin-top:.45rem}
+.sld{background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.35);padding:1rem 1rem .6rem;box-shadow:0 18px 40px -16px rgba(0,10,40,.7)}
+.sld svg{display:block;width:100%;height:auto}
+.sld .base{fill:none;stroke:#fff;stroke-opacity:.75;stroke-width:2}
+.sld .base .bus{stroke-width:7;stroke-opacity:1}
+.sld .sym text{font-family:var(--f-mono);font-size:13px;font-weight:500;fill:#fff}
+.sld .lab text{font-family:var(--f-mono);font-size:11px;fill:#BFD8FF}
+.sld .flow{fill:none;stroke:#8CCBFF;stroke-width:3.5;stroke-linecap:round;stroke-dasharray:16 100;stroke-dashoffset:16;opacity:0;animation:flow 2.6s ease-out .5s 1 both;filter:drop-shadow(0 0 5px #8CCBFF)}
+.sld .flow.d2{animation-delay:1.8s}.sld .flow.d3{animation-delay:2.1s}
+@keyframes flow{0%{opacity:1;stroke-dashoffset:16}100%{opacity:1;stroke-dashoffset:-100}}
+.sld .cap{font-family:var(--f-mono);font-size:.72rem;color:#CFE0FF;margin-top:.3rem}
+.pics{display:grid;grid-template-columns:1fr 1fr;gap:.6rem;margin-top:.7rem}
+.pics figure{margin:0;min-width:0}
+.pics button{display:block;width:100%;padding:0;border:3px solid #fff;background:var(--sky);cursor:zoom-in;box-shadow:0 14px 30px -14px rgba(0,10,40,.8)}
+.pics img{width:100%;aspect-ratio:4/3;object-fit:cover;object-position:50% 78%}
+.pics figure:nth-child(2) img{object-position:50% 62%}
+.pics figcaption{font-family:var(--f-mono);font-size:.72rem;color:#CFE0FF;margin-top:.3rem}
+@media (prefers-reduced-motion:reduce){.sld .flow{animation:none;opacity:0}}
+.thumbs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.6rem;margin-top:.8rem;max-width:520px;margin-left:auto}
+.thumbs figure{margin:0;min-width:0}
+.thumbs button{display:block;width:100%;padding:0;border:3px solid #fff;background:var(--sky);cursor:zoom-in;box-shadow:0 12px 26px -12px rgba(0,10,40,.8)}
+.thumbs img{width:100%;aspect-ratio:4/3;object-fit:cover;object-position:50% 30%}
+.thumbs figure:nth-child(2) img{object-position:50% 48%}
+.thumbs figcaption{font-family:var(--f-mono);font-size:.72rem;color:#CFE0FF;margin-top:.3rem}
+.strip{position:relative;z-index:2;margin-top:-2.6rem}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,180px),1fr));gap:1rem 2rem;background:#fff;border:1px solid var(--line);padding:1.3rem 1.6rem;box-shadow:0 22px 40px -26px rgba(10,61,145,.7)}
+.stats div b{display:block;font-family:var(--f-display);font-size:1.9rem;font-weight:800;line-height:1.1;color:var(--accent)}
+.stats div span{font-size:.86rem;color:var(--muted)}
+
+/* sections */
+section{padding-block:clamp(2.2rem,6vw,4rem);border-top:1px solid var(--line)}
+section:nth-of-type(odd){background:var(--surface)}
+section{position:relative;overflow:hidden}
+section>.wrap{position:relative;z-index:1}
+section::after{content:"";position:absolute;top:0;right:0;width:420px;height:300px;max-width:70%;background:var(--circuit) no-repeat right top/contain;pointer-events:none}
+section:nth-of-type(even)::after{top:auto;bottom:0;right:auto;left:0;transform:rotate(180deg)}
+.ico{display:inline-grid;place-items:center;width:44px;height:44px;background:var(--accent);color:#fff;flex:none;box-shadow:0 8px 18px -8px rgba(11,92,230,.8)}
+.ico svg{width:24px;height:24px;stroke:currentColor;fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+#kontak{background:linear-gradient(135deg,#061A44,#0A3D91 60%,#0B5CE6);color:#fff}
+#kontak::after{background-image:var(--circuit-light)}
+#kontak .sh p{color:#D6E5FF}
+#kontak .contact div{color:var(--ink)}
+#kontak .contact a{color:var(--accent)}
+#kontak .ico{background:#fff;color:var(--bus)}
+.vid{margin:1rem 0 0}
+.vid video{display:block;width:100%;max-height:440px;background:#000;object-fit:contain;border:1px solid var(--line)}
+.vid figcaption{font-size:.78rem;color:var(--muted);margin-top:.35rem}
+.card h3.long{font-size:.98rem;line-height:1.3}
+.sh{display:flex;flex-wrap:wrap;align-items:center;gap:.4rem 1rem;margin-bottom:1.6rem}
+.sh h2{font-size:clamp(1.7rem,4vw,2.4rem);font-weight:800}
+.sh p{margin:0;color:var(--muted);max-width:60ch}
+
+/* about */
+.about{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:2rem}
+.about p{margin:0 0 1rem}
+.about p.big{font-size:1.15rem}
+.kv{display:grid;gap:0;border:1px solid var(--line);background:var(--card)}
+.kv div{padding:.8rem 1rem;border-bottom:1px solid var(--line)}
+.kv div:last-child{border-bottom:0}
+.kv dt{margin:0}
+.kv dd{margin:.15rem 0 0;font-weight:500}
+
+/* experience with busbar */
+.jobs{position:relative;display:grid;gap:2.4rem;padding-left:2.4rem}
+.jobs::before{content:"";position:absolute;left:8px;top:6px;bottom:6px;width:4px;background:var(--bus);opacity:.85}
+.job{position:relative;min-width:0}
+.job::before{content:"";position:absolute;left:calc(-2.4rem + 1px);top:.35rem;width:20px;height:20px;background:var(--card);border:4px solid var(--bus)}
+.job.now::before{background:var(--accent);border-color:var(--accent)}
+.job::after{content:"";position:absolute;left:calc(-2.4rem + 21px);top:calc(.35rem + 8px);width:calc(2.4rem - 21px - .6rem);height:3px;background:var(--bus);opacity:.85}
+.period{font-family:var(--f-mono);font-size:.8rem;color:var(--muted);display:flex;flex-wrap:wrap;gap:.2rem .7rem;align-items:center}
+.tag{background:var(--accent);color:var(--accent-ink);padding:.05rem .45rem;font-size:.7rem;letter-spacing:.08em;text-transform:uppercase}
+.job h3{font-size:clamp(1.25rem,3vw,1.6rem);font-weight:700;margin-top:.3rem}
+.job .org{color:var(--muted);margin:.2rem 0 .8rem}
+.job ul{margin:0;padding-left:1.1rem;max-width:74ch}
+.job li{margin:.3rem 0}
+
+/* galleries */
+.shots{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:.6rem;margin-top:1.1rem}
+.shot{margin:0;min-width:0}
+.shot button{display:block;width:100%;padding:0;border:1px solid var(--line);background:var(--sky);cursor:zoom-in;overflow:hidden}
+.shot img{width:100%;aspect-ratio:4/5;object-fit:cover;transition:transform .25s}
+.shot.wide img{aspect-ratio:4/3}
+.shot button:hover img{transform:scale(1.04)}
+.shot figcaption{font-size:.78rem;color:var(--muted);margin-top:.35rem;line-height:1.35}
+
+/* education + projects */
+.edu{display:grid;grid-template-columns:minmax(0,.6fr) minmax(0,1.4fr);gap:2rem;align-items:start}
+.edu .shot img{aspect-ratio:2/3}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,290px),1fr));gap:1rem}
+.card{background:var(--card);border:1px solid var(--line);padding:1.1rem 1.2rem;min-width:0}
+.card h3{font-size:1.1rem;font-weight:700;margin:.35rem 0 .5rem}
+.card p{margin:0;color:var(--muted);font-size:.95rem}
+.card.accent{border-top:4px solid var(--accent)}
+
+/* skills */
+.skills{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:1rem}
+.chips{display:flex;flex-wrap:wrap;gap:.4rem;margin:.6rem 0 0;padding:0;list-style:none}
+.chips li{font-size:.86rem;background:var(--sky);padding:.25rem .6rem;border:1px solid var(--line)}
+.chips.sw li{font-family:var(--f-mono);font-size:.8rem}
+
+/* certificates */
+.certs{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:1.1rem}
+.cert{background:var(--card);border:1px solid var(--line);display:flex;flex-direction:column;min-width:0}
+.cert button{padding:0;border:0;border-bottom:1px solid var(--line);background:var(--sky);cursor:zoom-in;display:block}
+.cert img{width:100%;aspect-ratio:4/3;object-fit:cover;object-position:top}
+.cert.tall img{object-position:50% 30%}
+.cert div{padding:.9rem 1.1rem 1.1rem}
+.cert h3{font-size:1.05rem;font-weight:700;margin:.25rem 0 .35rem}
+.cert p{margin:0;color:var(--muted);font-size:.92rem}
+details.units{margin-top:.6rem;font-size:.88rem}
+details.units summary{cursor:pointer;font-weight:600;color:var(--bus)}
+details.units ol{margin:.5rem 0 0;padding-left:1.2rem;color:var(--muted)}
+
+/* organisasi */
+.rows{border:1px solid var(--line);background:var(--card)}
+.row{display:grid;grid-template-columns:150px minmax(0,1fr);gap:.4rem 1.2rem;padding:.9rem 1.1rem;border-bottom:1px solid var(--line)}
+.row:last-child{border-bottom:0}
+.row .when{font-family:var(--f-mono);font-size:.78rem;color:var(--muted);padding-top:.2rem}
+.row h3{font-size:1.02rem;font-weight:700}
+.row p{margin:.2rem 0 0;color:var(--muted);font-size:.93rem}
+.sub{font-family:var(--f-display);font-size:1.2rem;font-weight:700;margin:2rem 0 .9rem}
+
+/* contact */
+.contact{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:1rem}
+.contact div{background:var(--card);border:1px solid var(--line);padding:1rem 1.1rem;min-width:0}
+.contact b{display:block;font-size:1.02rem;word-break:break-word;user-select:all;margin-top:.25rem;font-weight:500}
+.copy{margin-top:.6rem;font:inherit;font-size:.8rem;background:none;border:1px solid var(--line);padding:.2rem .6rem;cursor:pointer;color:var(--ink)}
+footer{padding-block:2rem 3rem;color:var(--muted);font-size:.85rem;border-top:1px solid var(--line)}
+
+/* lightbox */
+dialog{border:0;padding:0;background:transparent;max-width:min(96vw,1100px);max-height:94vh;color:#fff}
+dialog::backdrop{background:rgba(5,10,14,.86)}
+dialog img{max-height:84vh;width:auto;margin:0 auto;background:#fff}
+dialog p{text-align:center;margin:.6rem 0 0;font-size:.9rem}
+dialog button{position:absolute;top:.4rem;right:.4rem;font:inherit;background:var(--accent);color:var(--accent-ink);border:0;padding:.35rem .8rem;cursor:pointer;font-weight:600}
+
+@media (max-width:760px){
+  .hero,.about,.edu{grid-template-columns:minmax(0,1fr)}
+  .mosaic{aspect-ratio:1/1}
+  section::after{opacity:.6}
+  .row{grid-template-columns:minmax(0,1fr)}
+  .jobs{padding-left:2rem}
+  .job::before{left:calc(-2rem + 1px)}
+  .job::after{left:calc(-2rem + 21px);width:calc(2rem - 21px - .5rem)}
+  .shots{grid-template-columns:repeat(auto-fill,minmax(120px,1fr))}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.shot img,.btn{transition:none}.btn:hover{transform:none}}
+</style>
+
+<header class="wrap top">
+  <b>ZULKIFLY</b>
+  <nav aria-label="Navigasi">
+    <a href="#tentang">Tentang</a><a href="#pengalaman">Pengalaman</a><a href="#pendidikan">Pendidikan</a><a href="#keahlian">Keahlian</a><a href="#sertifikat">Sertifikat</a><a href="#organisasi">Organisasi</a><a href="#kontak">Kontak</a>
+  </nav>
+</header>
+
+<main>
+<div class="hero-band">
+<svg class="grid" viewBox="0 0 1200 640" preserveAspectRatio="xMidYMid slice" aria-hidden="true" fill="none" stroke="#9CC3FF" stroke-opacity=".28" stroke-width="1.5">
+  <path d="M0 90H170V170H330L380 220H520"/><path d="M0 330H110L170 390H420V470H560"/><path d="M0 540H240V600"/>
+  <path d="M1200 70H1040V150H900L850 200H760"/><path d="M1200 360H1060L1000 420H820V500H700"/><path d="M1200 560H1120V640"/>
+  <circle cx="520" cy="220" r="6"/><circle cx="560" cy="470" r="6"/><circle cx="240" cy="600" r="5"/><circle cx="760" cy="200" r="6"/><circle cx="700" cy="500" r="6"/><circle cx="170" cy="170" r="4"/><circle cx="1040" cy="150" r="4"/>
+  <path d="M640 120 560 250h60l-30 90 110-150h-62l36-70z" stroke-opacity=".22" stroke-width="2"/>
+</svg>
+<svg class="wave" viewBox="0 0 1200 50" preserveAspectRatio="none" aria-hidden="true"><path d="M0 25 C 75 0, 150 50, 225 25 S 375 0, 450 25 S 600 50, 675 25 S 825 0, 900 25 S 1050 50, 1125 25 S 1180 8, 1200 25" fill="none" stroke="#9CC3FF" stroke-width="2"/></svg>
+<div class="wrap hero">
+  <div>
+    <div class="idrow">
+      <img class="avatar" src="img/profil.jpg" alt="Foto formal Zulkifly" width="84" height="84">
+      <div><span class="label">Portofolio · Teknik Listrik</span><div class="sub">Zulkifly, S.Tr.T · Politeknik Negeri Ujung Pandang</div></div>
+    </div>
+    <h1>Zulkifly</h1>
+    <div class="role">Asisten Engineering Listrik &amp; Instrument, PLTU</div>
+    <p class="lead">Lulusan D4 Teknik Listrik dengan pengalaman di pembangkit PLTU, gardu induk, dan pemeliharaan kelistrikan industri. Terbiasa menganalisis gangguan, membaca data operasi, dan menyusun rekomendasi teknis yang bisa dikerjakan di lapangan.</p>
+    <ul class="facts">
+      <li>D4 Teknik Listrik · IPK 3,55/4,00</li>
+      <li>Sertifikasi BNSP 2025</li>
+      <li>Barru, Sulawesi Selatan</li>
+    </ul>
+    <div class="cta">
+      <a class="btn primary" href="#pengalaman">Lihat pengalaman</a>
+      <a class="btn" href="#kontak">Hubungi saya</a>
+    </div>
+  </div>
+  <div class="rightcol">
+    <figure class="bigpic"><button type="button" data-zoom="img/trafo.jpg" data-cap="Inspeksi transformator daya"><img src="img/trafo.jpg" alt="Zulkifly mengenakan wearpack dan helm di samping transformator daya" width="868" height="1157"></button><figcaption>Inspeksi transformator daya</figcaption></figure>
+    <div class="thumbs">
+      <figure><button type="button" data-zoom="img/hero-mv.jpg" data-cap="Instalasi switchgear di GI Hanrui"><img src="img/hero-mv.jpg" alt="Instalasi switchgear di gardu induk Hanrui" width="868" height="1157"></button><figcaption>Instalasi switchgear</figcaption></figure>
+      <figure><button type="button" data-zoom="img/gi-kontrol2.jpg" data-cap="Monitoring di ruang CCR GI Shuoshi"><img src="img/gi-kontrol2.jpg" alt="Zulkifly memantau single line diagram di ruang CCR gardu induk Shuoshi" width="868" height="1157"></button><figcaption>Monitoring CCR Shuoshi</figcaption></figure>
+    </div>
+  </div>
+</div>
+</div>
+<div class="strip"><div class="wrap"><div class="stats">
+  <div><b>3,55</b><span>IPK D4 Teknik Listrik</span></div>
+  <div><b>5</b><span>tempat kerja dan magang industri</span></div>
+  <div><b>7</b><span>unit kompetensi BNSP</span></div>
+</div></div></div>
+
+<section id="tentang"><div class="wrap">
+  <div class="sh"><span class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13 2 3 14h7l-1 8 10-12h-7z"/></svg></span><h2>Tentang</h2></div>
+  <div class="about">
+    <div>
+      <p class="big">Profesional di bidang teknik elektro yang bekerja dari sisi operasi, pemeliharaan, sampai analisis engineering.</p>
+      <p>Pengalaman saya mencakup tiga sisi pembangkitan dan penyaluran listrik: ruang kontrol (CCR PLTU dan gardu induk), pekerjaan lapangan (motor, transformator, panel, switchgear), dan analisis data gangguan untuk mendukung keandalan peralatan.</p>
+      <p>Saya memahami sistem tenaga listrik dan sistem kontrol industri, serta menerapkan K3 dalam setiap pekerjaan. Di luar pekerjaan, saya aktif memimpin organisasi sejak SMA sampai kuliah.</p>
+    </div>
+    <dl class="kv">
+      <div><dt class="label">Posisi saat ini</dt><dd>Asisten Engineering Listrik &amp; Instrument, PT Lentera Energi Kobarru (PLTU Barru)</dd></div>
+      <div><dt class="label">Pendidikan</dt><dd>D4 Teknik Listrik, Politeknik Negeri Ujung Pandang (2021–2025)</dd></div>
+      <div><dt class="label">Tugas akhir</dt><dd>Pengaruh arus eksitasi terhadap daya reaktif generator sinkron Unit 3 PLTU Barru</dd></div>
+    </dl>
+  </div>
+</div></section>
+
+<section id="pengalaman"><div class="wrap">
+  <div class="sh"><span class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="7" width="18" height="13"/><path d="M9 7V4h6v3M3 13h18"/></svg></span><h2>Pengalaman kerja</h2><p>Dari yang terbaru. Garis biru di kiri menghubungkan seluruh perjalanan, seperti busbar pada single line diagram.</p></div>
+  <div class="jobs">
+
+    <article class="job now">
+      <div class="period"><span class="tag">Saat ini</span><span>Mei 2026 – Sekarang</span></div>
+      <h3>Asisten Engineering Listrik dan Instrument</h3>
+      <div class="org">PT Lentera Energi Kobarru · PLTU Barru, Sulawesi Selatan</div>
+      <ul>
+        <li>Menganalisis gangguan pada peralatan listrik dan instrumentasi, lalu menyusun Engineering Judgement dari data teknis dan histori gangguan.</li>
+        <li>Memberikan rekomendasi perbaikan dan tindakan pencegahan untuk meningkatkan keandalan peralatan.</li>
+        <li>Memantau pelaksanaan preventive, predictive, dan corrective maintenance, serta berkoordinasi dengan tim operasi, pemeliharaan, dan vendor.</li>
+        <li>Mengolah data teknis untuk evaluasi kinerja peralatan dan penyusunan laporan engineering.</li>
+      </ul>
+      <div class="shots">
+        <figure class="shot wide"><button data-zoom="img/lentera-dashboard.jpg" data-cap="Ruang presentasi dengan dashboard monitoring PLTU Barru"><img loading="lazy" src="img/lentera-dashboard.jpg" alt="Foto bersama di ruang presentasi dengan dashboard monitoring PLTU Barru di layar"></button><figcaption>Dashboard monitoring PLTU Barru</figcaption></figure>
+        <figure class="shot"><button data-zoom="img/hln.jpg" data-cap="Kegiatan Hari Listrik Nasional"><img loading="lazy" src="img/hln.jpg" alt="Zulkifly di depan spanduk Hari Listrik Nasional"></button><figcaption>Hari Listrik Nasional</figcaption></figure>
+      </div>
+    </article>
+
+    <article class="job">
+      <div class="period"><span>Jan 2026 – Mei 2026</span></div>
+      <h3>Electrical Technician</h3>
+      <div class="org">PT Hanrui Nickel Indonesia · Morowali, Sulawesi Tengah</div>
+      <ul>
+        <li>Instalasi dan commissioning peralatan kelistrikan industri: motor listrik, panel distribusi, dan sistem kontrol.</li>
+        <li>Inspeksi dan pengujian kelayakan peralatan listrik agar sesuai persyaratan operasional.</li>
+        <li>Troubleshooting dan analisis gangguan untuk menemukan penyebab kerusakan dan menentukan perbaikan.</li>
+        <li>Preventive dan corrective maintenance, termasuk penggantian komponen, sesuai standar teknis dan K3.</li>
+      </ul>
+      <div class="shots">
+        <figure class="shot"><button data-zoom="img/hr-panel.jpg" data-cap="Pekerjaan pada panel distribusi"><img loading="lazy" src="img/hr-panel.jpg" alt="Teknisi bekerja pada panel distribusi dengan MCCB dan terminal"></button><figcaption>Pekerjaan panel distribusi</figcaption></figure>
+        <figure class="shot"><button data-zoom="img/hr-switchgear.jpg" data-cap="Pengujian pada switchgear tegangan menengah dengan insulation resistance tester"><img loading="lazy" src="img/hr-switchgear.jpg" alt="Tim menguji switchgear tegangan menengah dengan insulation resistance tester"></button><figcaption>Pengujian switchgear tegangan menengah</figcaption></figure>
+        <figure class="shot"><button data-zoom="img/hero-mv.jpg" data-cap="Instalasi switchgear di GI Hanrui"><img loading="lazy" src="img/hero-mv.jpg" alt="Instalasi switchgear di gardu induk Hanrui"></button><figcaption>Instalasi switchgear, GI Hanrui</figcaption></figure>
+        <figure class="shot"><button data-zoom="img/hr-motor1.jpg" data-cap="Proses instal motor listrik"><img loading="lazy" src="img/hr-motor1.jpg" alt="Zulkifly memasang kabel pada terminal box motor listrik"></button><figcaption>Proses instal motor listrik</figcaption></figure>
+      </div>
+    </article>
+
+    <article class="job">
+      <div class="period"><span>Nov 2025 – Jan 2026</span></div>
+      <h3>Operator Gardu Induk <span class="mono" style="font-size:.7em;font-weight:400">(Maganghub)</span></h3>
+      <div class="org">PT Shuoshi Indonesia Investment · Morowali, Sulawesi Tengah</div>
+      <ul>
+        <li>Mengoperasikan dan memantau peralatan gardu induk agar penyaluran tenaga listrik berjalan aman dan andal.</li>
+        <li>Memantau tegangan, arus, daya, dan frekuensi secara berkala.</li>
+        <li>Melakukan manuver peralatan (PMT, PMS, dan proteksi) sesuai SOP dan instruksi operasi.</li>
+        <li>Memeriksa kondisi peralatan, melaporkan indikasi gangguan, serta mencatat data dan menyusun laporan operasi harian.</li>
+      </ul>
+      <div class="shots">
+        <figure class="shot"><button data-zoom="img/gi-kontrol2.jpg" data-cap="Memantau single line diagram di ruang kontrol gardu induk"><img loading="lazy" src="img/gi-kontrol2.jpg" alt="Operator memantau single line diagram di ruang kontrol gardu induk"></button><figcaption>Ruang kontrol gardu induk</figcaption></figure>
+        <figure class="shot"><button data-zoom="img/gi-kontrol1.jpg" data-cap="Video wall dan stasiun operator di ruang kontrol"><img loading="lazy" src="img/gi-kontrol1.jpg" alt="Video wall dan stasiun operator di ruang kontrol gardu induk"></button><figcaption>Video wall dan stasiun operator</figcaption></figure>
+        <figure class="shot"><button data-zoom="img/gi-tim.jpg" data-cap="Monitoring di ruang CCR GI Shuoshi"><img loading="lazy" src="img/gi-tim.jpg" alt="Tiga operator memantau layar di ruang kontrol"></button><figcaption>Monitoring di ruang CCR GI Shuoshi</figcaption></figure>
+        <figure class="shot"><button data-zoom="img/gi-switchyard.jpg" data-cap="Switchyard gardu induk"><img loading="lazy" src="img/gi-switchyard.jpg" alt="Switchyard gardu induk dengan struktur gantry dan isolator"></button><figcaption>Switchyard</figcaption></figure>
+      </div>
+    </article>
+
+    <article class="job">
+      <div class="period"><span>Mar 2025 – Jun 2025</span></div>
+      <h3>Operator CCR PLTU <span class="mono" style="font-size:.7em;font-weight:400">(Intern)</span></h3>
+      <div class="org">PT PLN Indonesia Power · UBP Barru, Sulawesi Selatan</div>
+      <ul>
+        <li>Terlibat memantau dan mengendalikan operasi unit PLTU lewat Distributed Control System (DCS): boiler, turbin, dan generator.</li>
+        <li>Menganalisis parameter operasi (daya, tegangan, arus, frekuensi) dan kestabilan unit.</li>
+        <li>Mencatat parameter harian dan membantu menyusun laporan operasi unit sesuai SOP.</li>
+      </ul>
+      <div class="shots">
+        <figure class="shot"><button data-zoom="img/ccr-1.jpg" data-cap="Memantau unit lewat layar DCS di Central Control Room"><img loading="lazy" src="img/ccr-1.jpg" alt="Tiga operator memantau layar DCS di Central Control Room PLTU"></button><figcaption>Memantau layar DCS</figcaption></figure>
+        <figure class="shot"><button data-zoom="img/ccr.jpg" data-cap="Memantau layar DCS di Central Control Room PLTU"><img loading="lazy" src="img/ccr.jpg" alt="Zulkifly mengenakan wearpack biru memantau layar DCS di Central Control Room PLTU"></button><figcaption>Di depan monitor DCS</figcaption></figure>
+        <figure class="shot"><button data-zoom="img/ccr-4.jpg" data-cap="Bekerja di Central Control Room PLTU bersama operator"><img loading="lazy" src="img/ccr-4.jpg" alt="Zulkifly bekerja di laptop di Central Control Room PLTU bersama operator"></button><figcaption>Di ruang kontrol PLTU</figcaption></figure>
+      </div>
+    </article>
+
+    <article class="job">
+      <div class="period"><span>Agu 2024 – Des 2024</span></div>
+      <h3>HAR Maintenance Listrik <span class="mono" style="font-size:.7em;font-weight:400">(Intern)</span></h3>
+      <div class="org">PT PLN Indonesia Power · UBP Barru, Sulawesi Selatan</div>
+      <ul>
+        <li>Preventive dan corrective maintenance motor, generator, transformator, panel, dan MCC.</li>
+        <li>Inspeksi, pengukuran, dan monitoring parameter kelistrikan agar operasi tetap stabil.</li>
+        <li>Troubleshooting, perbaikan, dan penggantian komponen sesuai standar K3.</li>
+        <li>Menangani gangguan sistem distribusi dan kontrol, lalu memverifikasi wiring diagram setelah pekerjaan.</li>
+      </ul>
+      <div class="shots">
+        <figure class="shot"><button data-zoom="img/har-motor.jpg" data-cap="Perbaikan motor listrik, 11 November 2024"><img loading="lazy" src="img/har-motor.jpg" alt="Perbaikan motor listrik di PLTU Barru"></button><figcaption>Perbaikan motor, 11 Nov 2024</figcaption></figure>
+        <figure class="shot"><button data-zoom="img/trafo.jpg" data-cap="Inspeksi transformator daya"><img loading="lazy" src="img/trafo.jpg" alt="Zulkifly di samping transformator daya"></button><figcaption>Inspeksi transformator</figcaption></figure>
+        <figure class="shot"><button data-zoom="img/baterai.jpg" data-cap="Pengukuran dengan clamp meter pada bank baterai"><img loading="lazy" src="img/baterai.jpg" alt="Pengukuran dengan clamp meter pada bank baterai"></button><figcaption>Clamp meter pada bank baterai</figcaption></figure>
+      </div>
+    </article>
+
+    <article class="job">
+      <div class="period"><span>Feb 2023 – Jul 2024</span></div>
+      <h3>Teknisi Instalasi Listrik</h3>
+      <div class="org">Freelance / Usaha Perorangan · Makassar, Sulawesi Selatan</div>
+      <ul>
+        <li>Memasang instalasi listrik rumah tinggal: penarikan kabel, MCB, saklar, stop kontak, dan penerangan.</li>
+        <li>Membaca dan membuat wiring diagram serta single line diagram sebagai acuan pemasangan.</li>
+        <li>Memperbaiki dan mengganti komponen yang rusak, lalu menguji instalasi agar aman dan sesuai standar.</li>
+      </ul>
+    </article>
+
+  </div>
+</div></section>
+
+<section id="pendidikan"><div class="wrap">
+  <div class="sh"><span class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m2 9 10-5 10 5-10 5z"/><path d="M6 11v5c0 1.5 3 3 6 3s6-1.5 6-3v-5"/></svg></span><h2>Pendidikan &amp; proyek</h2></div>
+  <div class="edu">
+    <figure class="shot" style="margin:0"><button data-zoom="img/wisuda.jpg" data-cap="Wisuda D4 Teknik Listrik, Politeknik Negeri Ujung Pandang"><img loading="lazy" src="img/wisuda.jpg" alt="Zulkifly mengenakan toga dan selempang wisuda"></button><figcaption>Wisuda, Politeknik Negeri Ujung Pandang</figcaption></figure>
+    <div>
+      <div class="card accent">
+        <span class="label">Sep 2021 – Agu 2025</span>
+        <h3>D4 Teknik Listrik, Politeknik Negeri Ujung Pandang</h3>
+        <p>Makassar, Sulawesi Selatan · IPK 3,55/4,00 · Gelar S.Tr.T</p>
+      </div>
+      <div class="cards" style="margin-top:1rem">
+        <div class="card"><span class="label">Tugas akhir</span><h3>Arus eksitasi dan daya reaktif generator</h3><p>Analisis pengaruh perubahan arus eksitasi terhadap daya reaktif generator sinkron Unit 3 PLTU Barru.</p></div>
+        <div class="card"><span class="label">Proyek akademik</span><h3>Modul pembelajaran PLTS</h3><p>Modul untuk memahami energi terbarukan lewat integrasi panel surya, inverter, dan sistem pemantauan energi.</p></div>
+        <div class="card"><span class="label">Proyek akademik</span><h3 class="long">Rancang Bangun Prototype Smart Hidroponik Berbasis Internet of Things (IoT) dengan Otomasi Pengisian Air dan Pengaturan Nutrisi AB Mix Berdasarkan Parameter Water Level dan PPM</h3><p>Prototipe hidroponik berbasis IoT dengan pengisian air otomatis dan pengaturan nutrisi AB Mix berdasarkan water level dan PPM.</p></div>
+        <div class="card"><span class="label">Proyek akademik</span><h3 class="long">Rancang Bangun Prototype Smart Home Berbasis Internet of Things (IoT) untuk Deteksi Dini Gempa Bumi, Kebocoran Gas, dan Kebakaran dengan Sistem Peringatan Buzzer, Lampu Indikator, dan Notifikasi Telegram</h3><p>Prototipe smart home berbasis IoT yang mendeteksi dini gempa bumi, kebocoran gas, dan kebakaran. Peringatan lewat buzzer, lampu indikator, dan notifikasi Telegram.</p>
+          <div class="shots" style="grid-template-columns:repeat(2,minmax(0,1fr))">
+            <figure class="shot"><button data-zoom="img/smarthome-1.jpg" data-cap="Maket prototipe smart home"><img loading="lazy" src="img/smarthome-1.jpg" alt="Maket prototipe smart home dengan laptop di ruang kelas"></button><figcaption>Maket prototipe smart home</figcaption></figure>
+            <figure class="shot wide"><button data-zoom="img/smarthome-2.jpg" data-cap="Presentasi prototipe smart home di kelas"><img loading="lazy" src="img/smarthome-2.jpg" alt="Presentasi prototipe smart home bersama teman sekelas"></button><figcaption>Presentasi di kelas</figcaption></figure>
+          </div></div>
+        <div class="card"><span class="label">Proyek akademik</span><h3 class="long">Rancang Bangun Sistem Monitoring Penggunaan Air PDAM Menggunakan Waterflow Sensor Berbasis Neural Network</h3><p>Sistem monitoring yang menghitung volume air dengan waterflow sensor dan mengonversinya menjadi biaya sesuai tarif PDAM. Sensor turbidity mendeteksi kekeruhan, dan air keruh dialihkan otomatis ke jalur pemfilteran.</p>
+          <div class="shots" style="grid-template-columns:repeat(2,minmax(0,1fr))">
+            <figure class="shot"><button data-zoom="img/pdam-1.jpg" data-cap="Prototipe monitoring air: pompa, relay, dan waterflow sensor pada jalur pipa"><img loading="lazy" src="img/pdam-1.jpg" alt="Prototipe monitoring air dengan pompa, modul relay, dan waterflow sensor pada pipa"></button><figcaption>Prototipe: pompa, relay, waterflow sensor</figcaption></figure>
+            <figure class="shot"><button data-zoom="img/pdam-2.jpg" data-cap="Proses perakitan prototipe monitoring air"><img loading="lazy" src="img/pdam-2.jpg" alt="Perakitan prototipe monitoring air bersama rekan"></button><figcaption>Proses perakitan</figcaption></figure>
+          </div></div>
+        <div class="card"><span class="label">Pengajaran</span><h3>Pemateri kelas PLC dasar</h3><p>Sistem kontrol, ladder diagram, pemetaan I/O, dan simulasi kontrol motor industri.</p>
+          <figure class="vid"><video controls playsinline preload="none" poster="img/plc-poster.jpg" aria-label="Dokumentasi mengajar kelas PLC dasar"><source src="video/plc.mp4" type="video/mp4"></video><figcaption>Dokumentasi mengajar kelas PLC</figcaption></figure></div>
+        <div class="card"><span class="label">Praktik kerja lapangan</span><h3>Pengujian tahanan isolasi generator</h3><p>Presentasi PKL di PLN Indonesia Power UBP Barru: pemeliharaan dan pengujian tahanan isolasi generator sinkron.</p></div>
+      </div>
+      <div class="shots">
+        <figure class="shot"><button data-zoom="img/pkl-presentasi.jpg" data-cap="Presentasi PKL: Pemeliharaan dan Pengujian Tahanan Isolasi Generator Sinkron"><img loading="lazy" src="img/pkl-presentasi.jpg" alt="Presentasi PKL di ruang rapat"></button><figcaption>Presentasi PKL</figcaption></figure>
+        <figure class="shot wide"><button data-zoom="img/pkl-grup.jpg" data-cap="Foto bersama setelah presentasi PKL"><img loading="lazy" src="img/pkl-grup.jpg" alt="Foto bersama setelah presentasi PKL"></button><figcaption>Foto bersama setelah presentasi</figcaption></figure>
+      </div>
+    </div>
+  </div>
+</div></section>
+
+<section id="keahlian"><div class="wrap">
+  <div class="sh"><span class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="6" y="6" width="12" height="12"/><path d="M9 2v4M15 2v4M9 18v4M15 18v4M2 9h4M2 15h4M18 9h4M18 15h4"/></svg></span><h2>Keahlian</h2></div>
+  <div class="skills">
+    <div class="card"><span class="label">Teknis</span>
+      <ul class="chips"><li>Sistem tenaga listrik</li><li>Operasi pembangkit</li><li>Instalasi listrik</li><li>PLC</li><li>Kontrol dan otomasi</li><li>Instrumentasi</li><li>Single line diagram</li><li>Wiring diagram</li></ul></div>
+    <div class="card"><span class="label">Perangkat lunak</span>
+      <ul class="chips sw"><li>ETAP</li><li>AutoCAD</li><li>SoMachine</li><li>Vijeo Designer</li><li>Arduino</li><li>HOMER</li><li>FluidSIM Pneumatics</li><li>Microsoft Office</li></ul></div>
+    <div class="card"><span class="label">Non-teknis</span>
+      <ul class="chips"><li>Kepemimpinan</li><li>Komunikasi</li><li>Public speaking</li><li>Kerja sama tim</li><li>Manajemen waktu</li><li>Analisis</li><li>Pemecahan masalah</li></ul></div>
+  </div>
+</div></section>
+
+<section id="sertifikat"><div class="wrap">
+  <div class="sh"><span class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="9" r="6"/><path d="m8.5 14-1.5 8 5-3 5 3-1.500-8"/></svg></span><h2>Sertifikasi &amp; pelatihan</h2><p>Klik gambar untuk memperbesar.</p></div>
+  <div class="certs">
+    <div class="cert tall">
+      <button data-zoom="img/cert-bnsp.jpg" data-cap="Sertifikat Kompetensi BNSP, 25 Agustus 2025"><img loading="lazy" src="img/cert-bnsp.jpg" alt="Sertifikat Kompetensi BNSP Pemasangan Instalasi Listrik Bangunan Sederhana"></button>
+      <div><span class="label">BNSP · 2025</span><h3>Pemasangan Instalasi Listrik Bangunan Sederhana</h3>
+        <p>Bidang Instalasi Pemanfaatan Tenaga Listrik. Diterbitkan 25 Agustus 2025 lewat LSP Politeknik Negeri Ujung Pandang, berlaku 3 tahun.</p>
+        <details class="units"><summary>7 unit kompetensi</summary><ol>
+          <li>Merancang instalasi listrik bangunan sederhana</li><li>Memasang instalasi listrik bangunan sederhana</li><li>Merakit dan memasang PHB penerangan</li><li>Memasang sistem pembumian</li><li>Menginspeksi rakitan dan pemasangan PHB penerangan</li><li>Menginspeksi pemasangan instalasi listrik bangunan sederhana</li><li>Menginspeksi pemasangan pembumian</li></ol></details></div>
+    </div>
+    <div class="cert">
+      <button data-zoom="img/cert-kemnaker.jpg" data-cap="Sertifikat Pelatihan Kemnaker, BPVP Pangkajene dan Kepulauan"><img loading="lazy" src="img/cert-kemnaker.jpg" alt="Sertifikat pelatihan Kemnaker BPVP Pangkajene dan Kepulauan"></button>
+      <div><span class="label">Kemnaker · Juni 2026</span><h3>Pengoperasian Aplikasi Perkantoran Dasar</h3><p>Kejuruan Teknologi Informasi dan Komunikasi, BPVP Pangkajene dan Kepulauan. 2–5 Juni 2026, 20 jam pelajaran.</p></div>
+    </div>
+    <div class="cert">
+      <button data-zoom="img/cert-magang.jpg" data-cap="Sertifikat Kerja Praktek/Magang, PLN Indonesia Power UBP Barru"><img loading="lazy" src="img/cert-magang.jpg" alt="Sertifikat magang PLN Indonesia Power UBP Barru"></button>
+      <div><span class="label">PLN Indonesia Power · 2024</span><h3>Kerja Praktek / Magang</h3><p>Diselesaikan 19 Agustus – 27 Desember 2024 di PT PLN Indonesia Power UBP Barru.</p></div>
+    </div>
+    <div class="cert">
+      <button data-zoom="img/cert-seminar.jpg" data-cap="Sertifikat seminar PLN UP2D Makassar, 24 April 2024"><img loading="lazy" src="img/cert-seminar.jpg" alt="Sertifikat seminar Proses Bisnis PLN dan Peduli Bahaya Listrik"></button>
+      <div><span class="label">PLN UP2D Makassar · 2024</span><h3>Proses Bisnis PLN &amp; Peduli Bahaya Listrik</h3><p>Seminar peserta, 24 April 2024, Teknik Elektro Politeknik Negeri Ujung Pandang.</p></div>
+    </div>
+  </div>
+</div></section>
+
+<section id="organisasi"><div class="wrap">
+  <div class="sh"><span class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8" r="3"/><path d="M3 20c0-3.300 2.700-6 6-6s6 2.700 6 6"/><circle cx="17" cy="9" r="2.500"/><path d="M16 14.200c2.800.3 5 2.600 5 5.800"/></svg></span><h2>Organisasi, kepemimpinan &amp; penghargaan</h2></div>
+  <div class="rows">
+    <div class="row"><div class="when">Okt 2024 – Sekarang</div><div><h3>Majelis Pertimbangan Organisasi · GAPPEMBAR Komisariat PNUP</h3><p>Mendirikan organisasi kedaerahan bagi mahasiswa Kabupaten Barru dan memberi rekomendasi strategis sesuai AD/ART.</p></div></div>
+    <div class="row"><div class="when">2023 – 2024</div><div><h3>Karteker · GAPPEMBAR Komisariat PNUP</h3><p>Berkontribusi sebagai Karteker GAPPEMBAR Komisariat Politeknik Negeri Ujung Pandang, periode 2023–2024.</p></div></div>
+    <div class="row"><div class="when">Feb 2025</div><div><h3>Relawan pengajar · Macaca Group, Maros</h3><p>Pemateri kelas kehutanan di wilayah 3T Kabupaten Maros, dengan metode belajar yang menyenangkan.</p></div></div>
+    <div class="row"><div class="when">Jul 2023 – Jun 2024</div><div><h3>Anggota UKH BC · Himpunan Mahasiswa Elektro PNUP</h3><p>Mendukung publikasi dan humas HME serta pelatihan dasar teknologi dan perangkat lunak untuk anggota.</p></div></div>
+    <div class="row"><div class="when">Jul 2022 – Feb 2024</div><div><h3>Ketua Umum · Dewan Kerja Ranting Soppeng Riaja</h3><p>Memimpin kegiatan Pramuka Siaga dan Penggalang se-Kecamatan Soppeng Riaja, termasuk perkemahan dengan lebih dari 50 panitia.</p></div></div>
+    <div class="row"><div class="when">Apr 2021 – Agu 2022</div><div><h3>Ketua Umum · GAPPEMBAR Komisariat III Soppeng Riaja</h3><p>Pengambil keputusan tertinggi di tingkat komisariat dan penanggung jawab utama jalannya organisasi.</p></div></div>
+    <div class="row"><div class="when">2020</div><div><h3>Wakil Ketua · OSIS SMA Negeri 2 Barru</h3><p>Mengawasi program kerja setiap bidang dan membantu menyusun laporan serta evaluasi pengurus.</p></div></div>
+    <div class="row"><div class="when">Des 2019 – Sep 2020</div><div><h3>Pradana (Ketua Umum) · Ambalan Bala Putra Dewa</h3><p>Memimpin kegiatan Pramuka Penegak dan mengoordinasikan seluruh pengurus ambalan.</p></div></div>
+  </div>
+
+  <h3 class="sub">Penghargaan &amp; kewirausahaan</h3>
+  <div class="cards">
+    <div class="card accent"><span class="label">2020 · Kwarcab Barru</span><h3>Juara III Lomba Video Pendek</h3><p>Kampanye Melawan COVID-19 untuk Penegak dan Pandega, tingkat Kwartir Cabang Barru.</p></div>
+    <div class="card accent"><span class="label">Juni 2020 · Kabupaten Barru</span><h3>Finalis Duta Anak</h3><p>Finalis Duta Anak Kabupaten Barru 2020 dari Dinas PMDPPKBPPPA.</p></div>
+    <div class="card accent"><span class="label">Masa SMA</span><h3>Bisnis pertanian hidroponik</h3><p>Dimuat Barrupos.com: siswa SMA 2 Barru berusia 17 tahun yang mengembangkan bisnis hidroponik dari tugas sekolahnya.</p></div>
+  </div>
+  <div class="shots" style="grid-template-columns:repeat(auto-fill,minmax(200px,1fr))">
+    <figure class="shot wide"><button data-zoom="img/hidroponik.jpg" data-cap="Liputan Barrupos.com tentang usaha hidroponik"><img loading="lazy" src="img/hidroponik.jpg" alt="Zulkifly memegang selada hasil panen di instalasi hidroponik"></button><figcaption>Liputan Barrupos.com</figcaption></figure>
+    <figure class="shot wide"><button data-zoom="img/cert-juara.jpg" data-cap="Piagam Juara III Lomba Video Pendek, Kwarcab Barru 2020"><img loading="lazy" src="img/cert-juara.jpg" alt="Piagam Juara III lomba video pendek"></button><figcaption>Piagam Juara III</figcaption></figure>
+    <figure class="shot wide"><button data-zoom="img/cert-duta.jpg" data-cap="Sertifikat Finalis Duta Anak Kabupaten Barru 2020"><img loading="lazy" src="img/cert-duta.jpg" alt="Sertifikat finalis Duta Anak Kabupaten Barru"></button><figcaption>Sertifikat Finalis Duta Anak</figcaption></figure>
+    <figure class="shot wide"><button data-zoom="img/cert-karteker.jpg" data-cap="Sertifikat Karteker GAPPEMBAR Komisariat PNUP 2023–2024"><img loading="lazy" src="img/cert-karteker.jpg" alt="Sertifikat Karteker GAPPEMBAR Komisariat PNUP"></button><figcaption>Sertifikat Karteker</figcaption></figure>
+    <figure class="shot wide"><button data-zoom="img/cert-ketum.jpg" data-cap="Sertifikat Ketua Umum GAPPEMBAR Komisariat III Soppeng Riaja 2021–2022"><img loading="lazy" src="img/cert-ketum.jpg" alt="Sertifikat Ketua Umum GAPPEMBAR Komisariat III Soppeng Riaja"></button><figcaption>Sertifikat Ketua Umum</figcaption></figure>
+    <figure class="shot wide"><button data-zoom="img/cert-osis.jpg" data-cap="Sertifikat Wakil Ketua OSIS SMAN 2 Barru"><img loading="lazy" src="img/cert-osis.jpg" alt="Sertifikat Wakil Ketua OSIS SMAN 2 Barru"></button><figcaption>Sertifikat Wakil Ketua OSIS</figcaption></figure>
+    <figure class="shot wide"><button data-zoom="img/cert-pradana.jpg" data-cap="Sertifikat Pradana Ambalan Bala Putra Dewa SMAN 2 Barru"><img loading="lazy" src="img/cert-pradana.jpg" alt="Sertifikat Pradana Ambalan Bala Putra Dewa"></button><figcaption>Sertifikat Pradana</figcaption></figure>
+  </div>
+</div></section>
+
+<section id="kontak"><div class="wrap">
+  <div class="sh"><span class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14"/><path d="m3 7 9 7 9-7"/></svg></span><h2>Kontak</h2><p>Terbuka untuk peran engineering, operasi, dan pemeliharaan kelistrikan.</p></div>
+  <div class="contact">
+    <div><span class="label">Email</span><b>zulkiflyat05@gmail.com</b><button class="copy" data-copy="zulkiflyat05@gmail.com">Salin</button></div>
+    <div><span class="label">Telepon / WhatsApp</span><b>+62 853-4174-6875</b><button class="copy" data-copy="+62 853-4174-6875">Salin</button></div>
+    <div><span class="label">LinkedIn</span><b><a href="https://www.linkedin.com/in/zulkiflyat" target="_blank" rel="noopener">linkedin.com/in/zulkiflyat</a></b></div>
+    <div><span class="label">Domisili</span><b>Barru, Sulawesi Selatan</b></div>
+  </div>
+</div></section>
+</main>
+
+<footer><div class="wrap">Zulkifly · Portofolio, diperbarui November 2026</div></footer>
+
+<dialog id="lb" aria-label="Pratinjau gambar"><button id="lbx" type="button">Tutup</button><img id="lbi" alt=""><p id="lbc"></p></dialog>
+
+<script>
+(function(){
+  var d=document.getElementById('lb'),i=document.getElementById('lbi'),c=document.getElementById('lbc');
+  document.addEventListener('click',function(e){
+    var z=e.target.closest('[data-zoom]');
+    if(z&&d.showModal){i.src=z.getAttribute('data-zoom');i.alt=z.getAttribute('data-cap')||'';c.textContent=z.getAttribute('data-cap')||'';d.showModal();return}
+    var k=e.target.closest('[data-copy]');
+    if(k){var t=k.getAttribute('data-copy'),old=k.textContent;
+      var ok=function(){k.textContent='Tersalin';setTimeout(function(){k.textContent=old},1500)};
+      var sel=function(){var b=k.previousElementSibling,r=document.createRange();r.selectNodeContents(b);var s=getSelection();s.removeAllRanges();s.addRange(r);k.textContent='Terpilih';setTimeout(function(){k.textContent=old},1500)};
+      try{navigator.clipboard.writeText(t).then(ok,sel)}catch(err){sel()}
+      return}
+    if(e.target===d||e.target.id==='lbx')d.close();
+  });
+})();
+</script>
+
+</body></html>
