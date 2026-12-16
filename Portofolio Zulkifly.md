@@ -378,7 +378,7 @@ Sertifikat Pradana
 
 Terbuka untuk peran engineering, operasi, dan pemeliharaan kelistrikan.
 
-Email**zulkiflyat05@gmail.com**
+Email**zulkifly.eng@gmail.com**
 
 Telepon / WhatsApp**+62 853-4174-6875**
 
